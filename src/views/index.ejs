@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Routes</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-10">
+
+  <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-lg p-8">
+
+    <h1 class="text-3xl font-bold text-center mb-6">All Blog Routes</h1>
+
+    <p class="text-gray-600 text-center mb-8">
+      This page shows all HTTP routes used for the Blog CRUD system.
+    </p>
+
+    <div class="space-y-4">
+
+      <!-- CREATE -->
+      <div class="p-4 rounded-lg border bg-green-50 border-green-300">
+        <h2 class="font-bold text-green-700">Create Blog</h2>
+        <p class="text-gray-700 mt-1">
+          <b>GET:</b> <code>/blogs/create</code> – Show Create Form
+          <br>
+          <b>POST:</b> <code>/blogs/create</code> – Save new blog
+        </p>
+      </div>
+
+      <!-- READ ALL -->
+      <div class="p-4 rounded-lg border bg-blue-50 border-blue-300">
+        <h2 class="font-bold text-blue-700">Get All Blogs</h2>
+        <p class="text-gray-700 mt-1">
+          <b>GET:</b> <code>/blogs</code> – Show all blogs
+        </p>
+      </div>
+
+      <!-- READ SINGLE -->
+      <div class="p-4 rounded-lg border bg-yellow-50 border-yellow-300">
+        <h2 class="font-bold text-yellow-700">Get Single Blog</h2>
+        <p class="text-gray-700 mt-1">
+          <b>GET:</b> <code>/blogs/:id</code> – View one blog
+        </p>
+      </div>
+
+      <!-- UPDATE -->
+      <div class="p-4 rounded-lg border bg-purple-50 border-purple-300">
+        <h2 class="font-bold text-purple-700">Update Blog</h2>
+        <p class="text-gray-700 mt-1">
+          <b>GET:</b> <code>/blogs/:id/edit</code> – Edit Form
+          <br>
+          <b>POST:</b> <code>/blogs/:id/edit</code> – Update blog
+        </p>
+      </div>
+
+      <!-- DELETE -->
+      <div class="p-4 rounded-lg border bg-red-50 border-red-300">
+        <h2 class="font-bold text-red-700">Delete Blog</h2>
+        <p class="text-gray-700 mt-1">
+          <b>POST:</b> <code>/blogs/:id/delete</code> – Delete blog
+        </p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-8">
+      <a href="/blogs"
+        class="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+        Go to All Blogs
+      </a>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

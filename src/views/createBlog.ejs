@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Blog</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-white shadow-lg rounded-lg w-full max-w-xl p-8">
+    <h1 class="text-3xl font-bold text-center mb-6">Create Blog</h1>
+
+    <% if (error) { %>
+      <p class="text-red-600 text-center mb-4"><%= error %></p>
+    <% } %>
+
+    <form action="/blogs/create" method="POST" class="space-y-4">
+
+      <!-- Title -->
+      <div>
+        <label class="block mb-1 font-semibold">Title</label>
+        <input
+          type="text"
+          name="title"
+          required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+        >
+      </div>
+
+      <!-- Author -->
+      <div>
+        <label class="block mb-1 font-semibold">Author</label>
+        <input
+          type="text"
+          name="author"
+          required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+        >
+      </div>
+
+      <!-- Category -->
+      <div>
+        <label class="block mb-1 font-semibold">Category</label>
+        <input
+          type="text"
+          name="category"
+          required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+        >
+      </div>
+
+      <!-- Thumbnail -->
+      <div>
+        <label class="block mb-1 font-semibold">Thumbnail URL</label>
+        <input
+          type="url"
+          name="thumbnail"
+          placeholder="https://example.com/image.jpg"
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+        >
+      </div>
+
+      <!-- YouTube Video URL -->
+      <div>
+        <label class="block mb-1 font-semibold">YouTube Video URL</label>
+        <input
+          type="url"
+          name="videoUrl"
+          placeholder="https://youtube.com/..."
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none"
+        >
+      </div>
+
+      <!-- Submit -->
+      <button
+        type="submit"
+        class="w-full bg-blue-600 text-white py-2 rounded font-semibold hover:bg-blue-700 transition"
+      >
+        Create Blog
+      </button>
+
+    </form>
+
+    <div class="text-center mt-6">
+      <a href="/blogs" class="inline-block text-gray-700 hover:text-blue-600 font-medium">
+        ← Back to All Blogs
+      </a>
+    </div>
+
+  </div>
+
+</body>
+
+</html>
