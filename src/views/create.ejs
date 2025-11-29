@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h1 class="text-3xl font-bold mb-6">Create Blog</h1>
+
+<form action="/blogs" method="POST" enctype="multipart/form-data" class="bg-white p-6 rounded shadow w-full md:w-1/2">
+
+    <label class="block mb-2 font-semibold">Title</label>
+    <input type="text" name="title" class="border p-2 w-full mb-4" required>
+
+    <label class="block mb-2 font-semibold">Author</label>
+    <input type="text" name="author" class="border p-2 w-full mb-4" required>
+
+    <label class="block mb-2 font-semibold">Category</label>
+    <input type="text" name="category" class="border p-2 w-full mb-4">
+
+    <label class="block mb-2 font-semibold">Description</label>
+    <textarea name="description" rows="5" class="border p-2 w-full mb-4" required></textarea>
+
+    <label class="block mb-2 font-semibold">Thumbnail</label>
+    <input type="file" name="thumbnail" class="border p-2 w-full mb-4">
+
+    <button class="bg-blue-600 text-white px-6 py-2 rounded">Create Blog</button>
+
+</form>
+
+</body>
+</html>

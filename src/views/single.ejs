@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="bg-white p-6 shadow rounded">
+
+    <img src="<%= blog.thumbnail %>" class="w-full h-80 object-cover rounded mb-6">
+
+    <h1 class="text-3xl font-bold mb-2"><%= blog.title %></h1>
+    <p class="text-gray-500 mb-4">By <%= blog.author %></p>
+
+    <p class="text-gray-700 text-lg mb-6"><%= blog.description %></p>
+
+    <a href="/" class="bg-blue-600 text-white px-4 py-2 rounded">Back to Home</a>
+
+</div>
+
+</body>
+</html>

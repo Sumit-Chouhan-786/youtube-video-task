@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+<h1 class="text-3xl font-bold mb-6">Edit Blog</h1>
+
+<form action="/api/blog/<%= blog._id %>?_method=PUT" method="POST" enctype="multipart/form-data" class="bg-white p-6 rounded shadow w-full md:w-1/2">
+
+    <label class="block mb-2 font-semibold">Title</label>
+    <input type="text" name="title" value="<%= blog.title %>" class="border p-2 w-full mb-4" required>
+
+    <label class="block mb-2 font-semibold">Author</label>
+    <input type="text" name="author" value="<%= blog.author %>" class="border p-2 w-full mb-4" required>
+
+    <label class="block mb-2 font-semibold">Category</label>
+    <input type="text" name="category" value="<%= blog.category %>" class="border p-2 w-full mb-4">
+
+    <label class="block mb-2 font-semibold">Description</label>
+    <textarea name="description" rows="5" class="border p-2 w-full mb-4"><%= blog.description %></textarea>
+
+    <label class="block mb-2 font-semibold">Thumbnail</label>
+    <img src="<%= blog.thumbnail %>" class="h-32 mb-3 rounded">
+    <input type="file" name="thumbnail" class="border p-2 w-full mb-4">
+
+    <button class="bg-yellow-500 text-white px-6 py-2 rounded">Update Blog</button>
+
+</form>
+
+</body>
+</html>

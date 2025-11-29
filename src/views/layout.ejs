@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= title || "Blog App" %></title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;  
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- NAVBAR -->
+    <nav class="bg-blue-600 text-white py-4">
+        <div class="container mx-auto flex justify-between">
+            <a href="/" class="font-bold text-xl">Blog App</a>
+            <a href="/blogs/create" class="bg-white text-blue-600 px-4 py-1 rounded">+ Create Blog</a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container mx-auto p-6">
+        <%- body %>
+    </div>
+
+</body>
+</html>
